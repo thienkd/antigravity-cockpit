@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "cockpit": {
+      "command": "node",
+      "args": ["./daemon/mcp_server.js"],
+      "env": {
+        "NODE_USE_ENV_PROXY": "0"
+      }
+    }
+  }
+}

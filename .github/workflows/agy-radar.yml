@@ -1,0 +1,52 @@
+name: Antigravity Feature Radar
+
+on:
+  schedule:
+    - cron: '0 2 * * 1'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  radar:
+    name: Check Antigravity Upstream Releases & Docs
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Run Antigravity Feature Radar diff
+        id: radar
+        run: |
+          node .github/scripts/agy_radar.js \
+            --state .github/agy_radar_state.json \
+            --out-json "${RUNNER_TEMP}/agy_radar_report.json" \
+            --out-md "${RUNNER_TEMP}/agy_radar_issue.md"
+
+      - name: Open or deduplicate Radar Issue
+        if: steps.radar.outputs.has_changes == 'true'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          RADAR_FP: ${{ steps.radar.outputs.fingerprint }}
+          RADAR_TITLE: ${{ steps.radar.outputs.issue_title }}
+          RADAR_BODY_FILE: ${{ runner.temp }}/agy_radar_issue.md
+        run: |
+          gh label create "agy-radar" --description "Automated Antigravity upstream feature & compatibility radar" --color "38bdf8" --force || true
+          MARKER="<!-- agy-radar-fingerprint:${RADAR_FP} -->"
+          EXISTING_NUMBER=$(gh issue list --state open --label "agy-radar" --json number,body --jq "map(select(.body | contains(\"${MARKER}\"))) | .[0].number // empty")
+          if [ -n "${EXISTING_NUMBER}" ]; then
+            echo "Matching agy-radar issue #${EXISTING_NUMBER} already open for fingerprint ${RADAR_FP}; skipping duplicate."
+            exit 0
+          fi
+          gh issue create \
+            --title "${RADAR_TITLE}" \
+            --body-file "${RADAR_BODY_FILE}" \
+            --label "agy-radar"

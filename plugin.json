@@ -1,0 +1,34 @@
+{
+  "name": "antigravity-cockpit",
+  "displayName": "Cockpit & Theme Studio",
+  "version": "1.0.0",
+  "description": "Zero-dependency Agentic IDE Cockpit & 120fps Zero-Live-Blur Theme Studio: Context 4-bucket & Cache Hit telemetry, 7-day Quota Pacing, Swarm 3-Tier Roster, Git Branch Pill, Privacy Shield, OKLCH Forge & .agytheme v3.0 packs.",
+  "logo": "assets/logo.svg",
+  "author": {
+    "name": "thienkd",
+    "url": "https://github.com/thienkd"
+  },
+  "homepage": "https://github.com/thienkd/antigravity-cockpit",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/thienkd/antigravity-cockpit.git"
+  },
+  "keywords": [
+    "cockpit",
+    "telemetry",
+    "context",
+    "quota",
+    "swarm",
+    "theme",
+    "oklch",
+    "privacy-shield",
+    "zero-dependency",
+    "mcp-app"
+  ],
+  "suggestedPrompts": [
+    "Open Cockpit & Theme Studio to inspect context 4-bucket breakdown, cache hit rate, and 7-day quota pace",
+    "Switch visual theme to Aurora Borealis and enable Deep Focus mode",
+    "Export the current conversation to clean Markdown with PII redaction",
+    "Run Compatibility Doctor to check Antigravity DOM contracts and optional 120fps CDP status"
+  ]
+}

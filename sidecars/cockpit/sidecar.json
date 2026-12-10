@@ -1,0 +1,24 @@
+{
+  "command": "node",
+  "args": ["../../daemon/index.js", "--sidecar"],
+  "env": {
+    "NODE_USE_ENV_PROXY": "0"
+  },
+  "restart_policy": "always",
+  "display_name": "Cockpit & Theme Studio",
+  "description": "Local-first Context 4-bucket & Cache Hit telemetry, 7-day Quota Pacing, Swarm 3-Tier Roster, and optional 120fps Visual Engine.",
+  "has_web_ui": true,
+  "agent_permissions": {
+    "allows_user_interactions": false
+  },
+  "ui_config": {
+    "display_name": "Cockpit & Theme Studio",
+    "views": [
+      {
+        "path": "/",
+        "entrypoint": "SIDECAR_UI_ENTRYPOINT_AUX_PANE",
+        "title": "Cockpit & Theme Studio"
+      }
+    ]
+  }
+}

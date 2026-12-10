@@ -1,0 +1,8 @@
+dist/
+node_modules/
+*.log
+*.pid
+.DS_Store
+Thumbs.db
+theme_config.json
+*.agytheme

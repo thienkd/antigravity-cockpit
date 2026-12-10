@@ -1,0 +1,25 @@
+{
+  "name": "antigravity-cockpit",
+  "version": "1.0.0",
+  "description": "Zero-dependency Agentic IDE Cockpit & 120fps Zero-Live-Blur Theme Studio for Google Antigravity IDE (Pure MIT)",
+  "license": "MIT",
+  "private": false,
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/thienkd/antigravity-cockpit.git"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "scripts": {
+    "build": "node scripts/build_payload.js",
+    "test": "node tests/run_all.js",
+    "verify": "node scripts/verify_cdp.js",
+    "start": "node daemon/index.js",
+    "mcp": "node daemon/mcp_server.js",
+    "pack:bundle": "node scripts/pack_theme_bundle.js",
+    "uninstall": "node scripts/uninstall.js",
+    "uninstall:purge": "node scripts/uninstall.js --purge"
+  },
+  "dependencies": {}
+}

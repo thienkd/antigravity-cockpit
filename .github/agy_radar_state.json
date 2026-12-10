@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "releasesHash": "sha256:ac2b528d3a3d62b9a5b262829aa959e6e92dc8f9f883f74c994287fc00047518",
+  "learningIndexHash": "sha256:ebe0e26a58cf49ef9fd2c5a364aa829db863591402cbaa1a07e8dffd0ec8c873",
+  "products": {
+    "hub": {
+      "version": "2.39.0",
+      "date": "2026-12-08",
+      "url": "https://antigravity.google/docs/changelog/?tab=hub#rel-hub-2.39.0"
+    },
+    "ide": {
+      "version": "2.10.0",
+      "date": "2026-12-04",
+      "url": "https://antigravity.google/docs/changelog/?tab=ide#rel-ide-2.10.0"
+    },
+    "cli": {
+      "version": "1.5.16",
+      "date": "2026-11-24",
+      "url": "https://antigravity.google/docs/changelog/?tab=cli#rel-cli-1.5.16"
+    },
+    "sdk": {
+      "version": "0.1.24",
+      "date": "2026-11-16",
+      "url": "https://antigravity.google/docs/changelog/?tab=sdk#rel-sdk-0.1.24"
+    },
+    "models": {
+      "version": "gemini-4-neon",
+      "date": "2026-11-18",
+      "url": "https://antigravity.google/docs/changelog/?tab=hub#rel-models-gemini-4-neon"
+    }
+  },
+  "docs": {
+    "hooks": {
+      "title": "Hooks",
+      "sha": "c9b442c8a5d9d9a2",
+      "bytes": 22233,
+      "url": "https://antigravity.google/docs/hooks/",
+      "markdownUrl": "https://antigravity.google/docs/hooks.md"
+    },
+    "plugins": {
+      "title": "Plugins",
+      "sha": "9364752cf31e2a33",
+      "bytes": 15528,
+      "url": "https://antigravity.google/docs/plugins/",
+      "markdownUrl": "https://antigravity.google/docs/plugins.md"
+    },
+    "build-plugins": {
+      "title": "Build plugins",
+      "sha": "d69c49bdb78534e2",
+      "bytes": 38625,
+      "url": "https://antigravity.google/docs/build-plugins/",
+      "markdownUrl": "https://antigravity.google/docs/build-plugins.md"
+    },
+    "mcp-apps": {
+      "title": "MCP Apps",
+      "sha": "fcfeba23219d62e1",
+      "bytes": 11495,
+      "url": "https://antigravity.google/docs/mcp-apps/",
+      "markdownUrl": "https://antigravity.google/docs/mcp-apps.md"
+    },
+    "swarm": {
+      "title": "Swarm (/swarm)",
+      "sha": "bb723fad0dad8c9d",
+      "bytes": 19580,
+      "url": "https://antigravity.google/docs/swarm/",
+      "markdownUrl": "https://antigravity.google/docs/swarm.md"
+    },
+    "sidecars": {
+      "title": "Sidecars",
+      "sha": "7f1e4c7f52263b94",
+      "bytes": 6743,
+      "url": "https://antigravity.google/docs/sidecars/",
+      "markdownUrl": "https://antigravity.google/docs/sidecars.md"
+    },
+    "marketplace": {
+      "title": "Marketplace",
+      "sha": "6ae99508280847a0",
+      "bytes": 65678,
+      "url": "https://antigravity.google/docs/marketplace/",
+      "markdownUrl": "https://antigravity.google/docs/marketplace.md"
+    },
+    "changelog": {
+      "title": "Changelog",
+      "sha": "6b664e4a71562507",
+      "bytes": 707951,
+      "url": "https://antigravity.google/docs/changelog/",
+      "markdownUrl": "https://antigravity.google/docs/changelog.md"
+    }
+  }
+}
